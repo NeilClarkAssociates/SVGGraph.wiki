@@ -1,5 +1,3 @@
-# Line Graphs
-
 > Original Documentation: http://www.goat1000.com/svggraph-line.php
 
 ## New Features
