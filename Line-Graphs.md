@@ -34,8 +34,8 @@ $settings = array(
   'break_minimum' => 2
 );
 
-// No line will be drawn between `Dough` and `So`.
-// A line WILL be drawn between `So` and `Lard`.
+// No line will be drawn between 'Dough' and 'So'.
+// A line WILL be drawn between 'So' and 'Lard'.
 $values = array(
   array('Dough' => 30, 'Ray' => NULL, 'Me' => NULL, 'So' => 25, 'Far' => NULL, 'Lard' => 35)
 );
